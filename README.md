@@ -1,8 +1,4 @@
-# Ransomware-attack-and-mitigation-project
-Detection and Incident Response pipeline for ransomware behavior. CSCE 5550 (Intro to Cyber Security), UNT, Fall 2025.
-
-
-# Ransomware Behavior and Defensive Response Study
+# Ransomware Behavior and Defensive Response
 
 A writeup of an academic project studying ransomware attack mechanics and building a complete detection and incident response pipeline in an isolated lab environment.
 
